@@ -1,0 +1,13 @@
+{
+  "repo": "CODMW3iOS",
+  "revision": "aa521e609dafda382e65141aac1dfe98b8057cd2",
+  "title": "Call of Duty: Modern Warfare 3",
+  "disc": "1",
+  "media": "30775D59",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "e94de720373d668a2bd592dfc74339bfbbc98cca993176fcd055b1449633bcd1"
+    }
+  ]
+}
